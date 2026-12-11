@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logotipo de EquIA">
+  <rect width="64" height="64" rx="14" fill="#2563eb"/>
+  <path d="M32 12v40M18 52h28" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 22h36" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 22l-6 14h12zM50 22l-6 14h12z" fill="#10b981" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="32" cy="12" r="4" fill="#10b981"/>
+</svg>
