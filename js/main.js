@@ -11,6 +11,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initPricingToggle();
   initReveal();
   initContactForm();
+  initNewsletter();
+  initBackToTop();
   setYear();
 });
 
@@ -150,6 +152,33 @@ function initContactForm() {
     form.reset();
     if (counter) counter.textContent = `0/${MAX}`;
   });
+}
+
+/* Validación del formulario del boletín */
+function initNewsletter() {
+  const form = document.querySelector("#newsletter-form");
+  if (!form) return;
+  const input = form.querySelector("#news-email");
+  const msg = document.querySelector("#news-msg");
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim());
+    input.classList.toggle("invalid", !ok);
+    msg.style.color = ok ? "var(--color-success)" : "var(--color-error)";
+    msg.textContent = ok ? "¡Suscripción completada! Revisa tu correo." : "Introduce un correo electrónico válido.";
+    if (ok) form.reset();
+  });
+}
+
+/* Botón para volver al principio de la página */
+function initBackToTop() {
+  const btn = document.createElement("button");
+  btn.className = "back-to-top";
+  btn.setAttribute("aria-label", "Volver arriba");
+  btn.textContent = "↑";
+  document.body.appendChild(btn);
+  window.addEventListener("scroll", () => btn.classList.toggle("show", window.scrollY > 500));
+  btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 }
 
 function setYear() {
