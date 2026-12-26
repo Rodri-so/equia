@@ -237,3 +237,16 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
 .mt-2 { margin-top: 2rem; }
 .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s; }
 .js .reveal.visible { opacity: 1; transform: none; }
+
+/* ---------- Tablas comparativas ---------- */
+.table-wrap { overflow-x: auto; }
+.compare { width: 100%; border-collapse: collapse; background: var(--color-bg); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.compare th, .compare td { padding: .9rem 1rem; text-align: center; border-bottom: 1px solid var(--color-border); }
+.compare th { background: var(--color-primary); color: #fff; }
+.compare td:first-child, .compare th:first-child { text-align: left; }
+.compare tbody tr:hover { background: var(--color-bg-alt); }
+
+/* ---------- Boletín ---------- */
+.newsletter { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; max-width: 520px; margin: 0 auto; }
+.newsletter input { flex: 1; min-width: 220px; font: inherit; padding: .75rem 1rem; border: 1px solid var(--color-border); border-radius: 999px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
