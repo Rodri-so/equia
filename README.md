@@ -213,6 +213,8 @@ Elegimos organizaciones **reales** que representan las tres patas del ecosistema
 
 **Javier Chicharro.** Como CTO me encargué de la interactividad de la web. Incorporé la validación del correo en el boletín y el botón para volver arriba. También completé mi página personal.
 
+**Pablo Díaz.** Como CFO y COO me encargué de la parte financiera. Incorporé a la página de la startup el plan a tres años, con clientes, ingresos, costes y financiación. También completé mi página personal.
+
 ## 10. Problemas encontrados durante el desarrollo
 
 | Problema | Solución |
