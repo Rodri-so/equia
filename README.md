@@ -211,6 +211,8 @@ Elegimos organizaciones **reales** que representan las tres patas del ecosistema
 
 **Hugo Jiménez.** Como CMO y UX/UI Lead me encargué del blog y de la parte visual. Incorporé el formulario de suscripción al boletín y los estilos de las tablas comparativas. También completé mi página personal.
 
+**Javier Chicharro.** Como CTO me encargué de la interactividad de la web. Incorporé la validación del correo en el boletín y el botón para volver arriba. También completé mi página personal.
+
 ## 10. Problemas encontrados durante el desarrollo
 
 | Problema | Solución |
