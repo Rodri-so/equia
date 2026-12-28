@@ -6,7 +6,7 @@
 |---|---|
 | **Web publicada (GitHub Pages)** | https://rodri-so.github.io/equia/ |
 | **Repositorio** | https://github.com/Rodri-so/equia |
-| **Equipo** | Rodrigo de Santiago · Javier Chicharro · Ignacio Rodríguez · Hugo Jiménez · Pablo Dias |
+| **Equipo** | Rodrigo de Santiago · Javier Chicharro · Ignacio Rodríguez · Hugo Jiménez · Pablo Díaz |
 | **Licencia** | MIT (ver [LICENSE](LICENSE)) |
 
 ---
@@ -95,7 +95,7 @@ El equipo lo forman cinco personas y la práctica define siete roles, por lo que
 | **Javier Chicharro** | CTO | Es el integrante con más interés y soltura en programación. | Arquitectura del repositorio, JavaScript (menú, validación del formulario, filtros), despliegue en GitHub Pages y página 404. |
 | **Ignacio Rodríguez** | CPO | Le interesa entender a los usuarios y convertir problemas en funcionalidades. | Definición de EquIA Audit, página de producto, casos de uso y preguntas frecuentes. |
 | **Hugo Jiménez** | CMO y UX/UI Lead | Tiene sensibilidad por el diseño y la comunicación; ambos roles comparten la imagen de marca. | Identidad visual (logo, colores, tipografía), hoja de estilos global, diseño adaptable, blog y página de socios. |
-| **Pablo Dias** | CFO y COO | Es organizado y se maneja bien con números; planificar costes y tareas son responsabilidades complementarias. | Modelo de negocio y precios, organización de tareas y calendario, página de contacto e información legal. |
+| **Pablo Díaz** | CFO y COO | Es organizado y se maneja bien con números; planificar costes y tareas son responsabilidades complementarias. | Modelo de negocio y precios, organización de tareas y calendario, página de contacto e información legal. |
 
 Cada integrante es además responsable de su **página personal** en `public/equipo/`.
 
@@ -117,7 +117,7 @@ graph TD
     D --> D2[Javier Chicharro · CTO]
     D --> D3[Ignacio Rodríguez · CPO]
     D --> D4[Hugo Jiménez · CMO y UX/UI]
-    D --> D5[Pablo Dias · CFO y COO]
+    D --> D5[Pablo Díaz · CFO y COO]
     G --> I
     H --> I
 ```
