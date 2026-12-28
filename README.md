@@ -173,7 +173,7 @@ equia/
 | **Git y GitHub** | Control de versiones, trabajo en ramas y colaboración entre los cinco integrantes. |
 | **GitHub Pages** | Publicación gratuita del sitio estático. |
 | **Visual Studio Code** | Editor de código con la extensión Live Server para pruebas locales. |
-| **Herramientas de IA** | Apoyo en la generación de la estructura inicial y en la revisión de textos. Todo el código ha sido revisado y comprendido por el equipo. |
+| **Herramientas de IA** | Usamos Claude para generar una parte del código, y para resolver dudas con Git. El equipo aportó la idea, los datos y las decisiones, y revisó el resultado. |
 
 **Aprendizajes:** organizar un sitio con varias páginas y rutas relativas, reutilizar estilos mediante variables CSS, validar formularios sin servidor y coordinar a varias personas sobre un mismo repositorio.
 
