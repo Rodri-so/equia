@@ -207,6 +207,8 @@ Elegimos organizaciones **reales** que representan las tres patas del ecosistema
 
 **Proceso.** Empezamos por el sitemap y la estructura de carpetas, después la hoja de estilos global y la página de inicio, y a partir de ahí cada uno desarrolló sus páginas en commits independientes. La web se publicó en GitHub Pages desde las primeras fases para comprobar las rutas de forma continua.
 
+**Rodrigo de Santiago.** Como CEO creé EquIA y organicé el equipo, coordinando el trabajo para que todas las partes pasaran por mí antes de darse por terminadas. Revisé los errores de las aportaciones de cada compañero y participé en la creación del producto, EquIA Audit. También añadí a la página de inicio la hoja de ruta 2027-2030.
+
 ## 10. Problemas encontrados durante el desarrollo
 
 | Problema | Solución |
