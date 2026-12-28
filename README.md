@@ -209,6 +209,8 @@ Elegimos organizaciones **reales** que representan las tres patas del ecosistema
 
 **Rodrigo de Santiago.** Como CEO creé EquIA y organicé el equipo, coordinando el trabajo para que todas las partes pasaran por mí antes de darse por terminadas. Revisé los errores de las aportaciones de cada compañero y participé en la creación del producto, EquIA Audit. También añadí a la página de inicio la hoja de ruta 2027-2030.
 
+**Hugo Jiménez.** Como CMO y UX/UI Lead me encargué del blog y de la parte visual. Incorporé el formulario de suscripción al boletín y los estilos de las tablas comparativas. También completé mi página personal.
+
 ## 10. Problemas encontrados durante el desarrollo
 
 | Problema | Solución |
